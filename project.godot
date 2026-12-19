@@ -1,0 +1,32 @@
+; Engine configuration file.
+; Open this file in Godot 4.2+ (Project Manager -> Import -> project.godot) and press F5 to play.
+
+config_version=5
+
+[application]
+
+config/name="Пять ночей с Горшковым на Ozon"
+config/description="Хоррор на выживание в ночном ПВЗ Ozon в духе FNaF: камеры, радар, приманки, шум, вытяжка, перезагрузка систем, 5 ночей, Своя ночь 7/20 и две концовки."
+run/main_scene="res://scenes/Main.tscn"
+config/icon="res://assets/sprites/icon.png"
+config/features=PackedStringArray("4.2", "GL Compatibility")
+
+[autoload]
+
+GameData="*res://scripts/game_data.gd"
+SaveManager="*res://scripts/save_manager.gd"
+SoundEngine="*res://scripts/sound_engine.gd"
+
+[display]
+
+window/size/viewport_width=1280
+window/size/viewport_height=720
+window/size/resizable=true
+window/stretch/mode="canvas_items"
+window/stretch/aspect="expand"
+
+[rendering]
+
+renderer/rendering_method="gl_compatibility"
+renderer/rendering_method.mobile="gl_compatibility"
+environment/defaults/default_clear_color=Color(0.0196, 0.0314, 0.0431, 1)
